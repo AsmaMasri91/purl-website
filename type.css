@@ -70,7 +70,7 @@ html body .btn { flex-shrink: 0; min-height: var(--btn-h); }
   html body .acc__btn { min-height: 56px; }
   html body .ticker__list a { display: inline-flex; align-items: center; min-height: 44px; }
   html body .breadcrumb li { min-height: 24px; }
-  html body .site-footer__nav { gap: 4px; }
+  html body .site-footer__nav { gap: var(--space-4); }
   html body .site-footer__nav a { display: inline-flex; align-items: center; min-height: 44px; }
   html body .site-footer__capabilities ul { gap: 0; }
   html body .site-footer__capabilities a { display: inline-flex; align-items: center; min-height: 44px; }
@@ -97,7 +97,7 @@ html body .breadcrumb, html body .breadcrumb :is(a, span, li) { font-size: 14px 
 /* Industry cards: the text block is anchored to the bottom, so a long description grows upward and always keeps 24px below it, on hover or not */
 @media (min-width: 768px) {
   html body .industry:not(.industry--link) div { top: auto !important; bottom: 24px; inset-inline: 24px; transition: none; }
-  html body .industry:not(.industry--link) p { margin-top: 8px; }
+  html body .industry:not(.industry--link) p { margin-top: var(--space-8); }
   html body .industry--reveal:not(.industry--link) p { max-height: 0; margin-top: 0; overflow: hidden; opacity: 0; transition: max-height var(--motion), margin var(--motion), opacity var(--motion); }
-  html body .industry--reveal:not(.industry--link):is(:hover, :focus-visible, :focus-within) p { max-height: 260px; margin-top: 8px; opacity: 1; }
+  html body .industry--reveal:not(.industry--link):is(:hover, :focus-visible, :focus-within) p { max-height: 260px; margin-top: var(--space-8); opacity: 1; }
 }
