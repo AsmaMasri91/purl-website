@@ -338,7 +338,7 @@ main section[id] { scroll-margin-top: max(0px, calc(var(--header-clear) - var(--
 .site-footer__capabilities li { max-width: 165px; }
 .site-footer__legal { display: flex; gap: var(--space-40); font-size: 16px; font-weight: 300; line-height: 21px; white-space: nowrap; }
 .site-footer__legal a { text-decoration: underline; }
-.site-footer__logo { display: block; }
+.site-footer__logo { display: block; max-width: 100%; height: auto; }
 .site-footer__about h2 { margin-top: var(--space-40); font-size: 16px; font-weight: 600; line-height: 19.6px; }
 .site-footer__about h2 + p { max-width: 282px; margin-top: var(--space-20); font: 300 13px/19.6px var(--font-heading); }
 .site-footer__bottom { display: flex; justify-content: space-between; align-items: center; max-width: 1296px; margin: var(--space-64) auto 0; padding-top: var(--space-32); border-top: 1px solid rgb(255 255 255 / .6); }

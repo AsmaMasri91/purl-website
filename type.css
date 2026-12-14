@@ -101,3 +101,12 @@ html body .breadcrumb, html body .breadcrumb :is(a, span, li) { font-size: 14px 
   html body .industry--reveal:not(.industry--link) p { max-height: 0; margin-top: 0; overflow: hidden; opacity: 0; transition: max-height var(--motion), margin var(--motion), opacity var(--motion); }
   html body .industry--reveal:not(.industry--link):is(:hover, :focus-visible, :focus-within) p { max-height: 260px; margin-top: var(--space-8); opacity: 1; }
 }
+
+/* Footer column headings (Menu, Our Locations, Our Capabilities, Legal): one style on every screen,
+   a step above the 16px links beneath them and bold so each column reads as a group. */
+html body .site-footer :is(.site-footer__menu > h2, h2.site-footer__title, .site-footer__capabilities > h2) {
+  font-size: 18px !important;
+  line-height: 24px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0 !important;
+}
