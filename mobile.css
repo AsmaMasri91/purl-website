@@ -411,8 +411,6 @@
   .legal__section .btn { width: 100%; }
 
   /* ---------- Sustainability, Careers, News, ingredient pages ---------- */
-  .draft-note { padding-top: 24px; }
-  .draft-note .legal__notice { padding: 16px; font-size: 14px; line-height: 20px; }
   .spec { margin-block: 0; padding-block: 56px; }
   .spec .h1, .openings .h1, .news > .h1 { margin-top: 12px; }
   .spec__grid { gap: 16px; }

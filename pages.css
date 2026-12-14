@@ -244,7 +244,6 @@
 .page-hero--dark::after { background: linear-gradient(rgb(0 0 0 / .2), rgb(0 0 0 / .72) 71.379%); }
 /* Keeps the longer category headings clear of the text beside them on narrower desktops */
 @media (min-width: 1360px) { .page-hero--category h1 { max-width: calc(100% - 651px); } }
-.draft-note { padding-top: 40px; }
 
 .spec { padding-block: var(--space); }
 .spec .h1, .openings .h1, .news > .h1 { margin-top: 24px; }

@@ -51,10 +51,6 @@ def hero(eyebrow, h1, intro, img, buttons):
       </div>
     </section>'''
 
-DRAFT = '''    <!-- Remove this notice once the text on this page has been approved -->
-    <div class="draft-note wrap">
-      <p class="legal__notice" role="note"><strong>Draft content.</strong> Sample text written for review and not yet approved. Items in [brackets] still need to be confirmed.</p>
-    </div>'''
 CONTACT = f'          <a class="btn btn--white page-hero__primary" href="contact.html">Contact Our Team <img src="assets/chevron-dark.svg" width="8" height="18" alt=""></a>'
 
 # ---- listing
@@ -62,7 +58,6 @@ chips = '\n'.join(f'            <button class="chip" type="button" data-filter="
 listing = hero('News & Media', 'News and Media From PURL', 'Product launches, ingredient developments, and technical support from the PURL team.', 'about-operations.jpg',
                CONTACT) + f'''
 
-{DRAFT}
     <section class="news wrap" id="latest" aria-labelledby="latest-title">
       <p class="eyebrow">Announcements</p>
       <h2 class="h1" id="latest-title">Latest News &amp; Media</h2>
@@ -102,7 +97,6 @@ for n, i in enumerate(ITEMS):
     others = [x for x in ITEMS if x is not i][:3]
     body = f'''{hero(TYPES[ty], t, shown, img, CONTACT)}
 
-{DRAFT}
     <article class="article wrap" aria-labelledby="article-title">
       <p class="eyebrow"><time datetime="{iso}">{shown}</time></p>
       <h2 class="h1" id="article-title">{E(t)}</h2>
