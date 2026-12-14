@@ -48,7 +48,7 @@ each('.site-header', (header) => {
   // Switching language inside the menu moves the logo and button to the other side
   document.addEventListener('purl:language', () => { if (menu.open) requestAnimationFrame(align); });
 });
-window.matchMedia('(min-width: 1200px)').addEventListener('change', (query) => {
+window.matchMedia('(min-width: 1280px)').addEventListener('change', (query) => {
   if (query.matches) each('.mobile-menu[open]', (menu) => menu.close());
 });
 
