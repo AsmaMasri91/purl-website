@@ -1,0 +1,103 @@
+/* One typography scale for every page and breakpoint. Loaded last, so it settles any older per-section size.
+   Levels:  H1 page title (banner)  ·  H2 section heading  ·  H3 feature-card heading  ·  H4 small-card / list heading
+   Every heading is Medium (500). Change a level here and it changes everywhere. Sizes are px / line-height. */
+:root {
+  --h1: 64px; --h1-lh: 72px;
+  --h2: 48px; --h2-lh: 56px;
+  --h3: 32px; --h3-lh: 40px;
+  --h4: 24px; --h4-lh: 32px;
+  /* Text below the headings: lead-lg 24/32, lead 20/28, body 16/24, small 14/20, statements 32/40 and 48/56 */
+  --lead-lg: 24px; --lead-lg-lh: 32px; --lead: 20px; --lead-lh: 28px;
+  --stmt-l: 48px; --stmt-l-lh: 56px; --stmt-m: 32px; --stmt-m-lh: 40px;
+}
+
+/* H1: page titles */
+html body :is(.hero__title, .page-hero h1, .connect h1, .legal-hero h1, .search-hero h1) { font-size: var(--h1) !important; line-height: var(--h1-lh) !important; font-weight: 500 !important; letter-spacing: -.04em !important; }
+/* H2: section headings above content and cards */
+html body :is(.h1, .display, .sustain h2, .cta h2, .newsletter h2, .grades__head h2, .benefits__intro h2, .processed h2, .office__text h2, .faq h2) { font-size: var(--h2) !important; line-height: var(--h2-lh) !important; font-weight: 500 !important; letter-spacing: -.03em !important; }
+html body .faq h2 { text-box: normal; }
+/* H3: feature-card headings */
+html body :is(.launch-card h3, .stack-card h3, .bio-row h3, .grade h3, .sector h3, .snack h3, .pcard h3, .drive__text h3, .why__list h3, .split__panel h3, .product h3, .location h3, .legal__section h2, .article h2:not(.h1)) { font-size: var(--h3) !important; line-height: var(--h3-lh) !important; font-weight: 500 !important; letter-spacing: -.02em !important; }
+/* H4: small-card and list headings */
+html body :is(.solution h3, .industry h3, .benefit h3, .spec__card h3, .news-card h3, .app-card h3, .about__list h3, .newsletter__done h3, .sent h2, .enquiry h2, .results__help h2, .product h4) { font-size: var(--h4) !important; line-height: var(--h4-lh) !important; font-weight: 500 !important; letter-spacing: -.01em !important; }
+html body .launch-card h3 { top: 40px; }
+html body .grade h3 { top: 470px; }
+
+@media (max-width: 1199px) {
+  :root { --h1: 48px; --h1-lh: 56px; --h2: 40px; --h2-lh: 48px; --h3: 28px; --h3-lh: 36px; --h4: 24px; --h4-lh: 32px; --lead-lg: 24px; --lead-lg-lh: 32px; --stmt-l: 40px; --stmt-l-lh: 48px; --stmt-m: 32px; --stmt-m-lh: 40px; }
+}
+@media (max-width: 767px) {
+  :root { --h1: 36px; --h1-lh: 40px; --h2: 32px; --h2-lh: 40px; --h3: 24px; --h3-lh: 32px; --h4: 20px; --h4-lh: 28px; --lead-lg: 20px; --lead-lg-lh: 28px; --lead: 18px; --lead-lh: 28px; --stmt-l: 32px; --stmt-l-lh: 40px; --stmt-m: 24px; --stmt-m-lh: 32px; }
+  html body :is(.hero__title, .page-hero h1, .connect h1, .legal-hero h1, .search-hero h1) { letter-spacing: -.04em !important; }
+  html body .launch-card h3 { top: auto; }
+  html body .grade h3 { top: calc(100% - 76px); }
+}
+/* Arabic joins its letters, so none of the tight spacing applies */
+html[lang="ar"] body :is(h1, h2, h3, h4, .h1, .display, .hero__title) { letter-spacing: 0 !important; }
+
+/* ---------- Text styles below the headings (4pt grid: every size and line height is a multiple of 2 / 4) ---------- */
+html body :is(.eyebrow, .hero__eyebrow, .page-hero__eyebrow) { font-size: 14px !important; line-height: 16px !important; }
+/* Lead, large: hero and banner intros */
+html body :is(.hero__lead, .connect__lead, .about__list span, .about__item--loose, .about__list h3 + p) { font-family: var(--font-heading) !important; font-size: var(--lead-lg) !important; line-height: var(--lead-lg-lh) !important; font-weight: 400 !important; letter-spacing: -.01em !important; }
+/* Lead: the intro paragraph of a block */
+html body :is(.sector__copy p, .processed__text, .office__text p, .snack p, .bio-row p, .drive__text p, .launch-card p, .benefits__lead p, .team__panel p, .split__panel p, .why__list p, .spec__card p, .spec__card li, .grade p) { font-family: var(--font-body) !important; font-size: var(--lead) !important; line-height: var(--lead-lh) !important; font-weight: 400 !important; letter-spacing: 0 !important; }
+/* Statements */
+html body :is(.bio-intro__text p, .work__text p, .parent__card p) { font-family: var(--font-heading) !important; font-size: var(--stmt-l) !important; line-height: var(--stmt-l-lh) !important; font-weight: 300 !important; letter-spacing: -.02em !important; }
+html body :is(.intro__text, .drive__lead, .stack-card p) { font-family: var(--font-heading) !important; font-size: var(--stmt-m) !important; line-height: var(--stmt-m-lh) !important; font-weight: 300 !important; letter-spacing: -.02em !important; }
+/* Accordion and FAQ titles are small-card headings */
+html body :is(.acc__title, .acc__num, .faq summary span) { font-size: var(--h4) !important; line-height: var(--h4-lh) !important; font-weight: 500 !important; }
+/* Body */
+html body :is(.body-text, .story__goal, .vision__head p, .apps-head > p, .acc__panel p, .benefit p, .about__list p, .location__body, .location dt, .location dd, .product__body p, .product__body li, .legal__todo, .legal__notice, .site-footer__light, .site-footer__legal, .site-footer__legal a, .newsletter__lead, .site-footer__nav, .site-footer__about h2, .about__summary, .sustain p, .showcase__head > p:not(.eyebrow), .section-head > p:not(.eyebrow), .more-links p, .industry p, .solution p, .pcard p, .pillars p, .parent__foot p, .legal__section p, .legal__section li) { font-family: var(--font-body) !important; font-size: 16px !important; line-height: 24px !important; font-weight: 400 !important; letter-spacing: 0 !important; }
+/* Small */
+html body :is(.newsletter__note, .site-footer__bottom p, .site-footer__about p, .site-footer__contact, .site-footer__contact p, .site-footer__contact h2, .site-footer__capabilities, .site-footer__capabilities h2, .consent, .field label, .tag, .breadcrumb, .news-card__meta) { font-family: var(--font-body) !important; font-size: 14px !important; line-height: 20px !important; letter-spacing: 0 !important; }
+html body .site-footer__contact h2 { font-weight: 500 !important; }
+html body .site-footer__about h2 + p { font-weight: 400 !important; }
+html body .site-footer__light { font-size: 16px !important; line-height: 24px !important; }
+html body .tag { padding-block: 2px !important; }
+@media (max-width: 767px) {
+  html body :is(.sector__copy p, .processed__text, .office__text p, .snack p, .bio-row p, .drive__text p, .launch-card p, .benefits__lead p, .team__panel p, .split__panel p, .why__list p, .spec__card p, .spec__card li, .grade p) { font-size: 16px !important; line-height: 24px !important; }
+  html body .breadcrumb { font-size: 14px !important; }
+}
+
+/* Every button is exactly 48px tall, even inside a flex column that squeezes it */
+html body .btn { flex-shrink: 0; min-height: var(--btn-h); }
+
+/* Touch targets: at least 44 x 44px on phones. Small links keep their look; an invisible area around them grows the target. */
+@media (max-width: 767px) {
+  .breadcrumb a, .ticker__list a, .launch-card a, .text-link, .site-footer a:not(.btn), .location__cta { position: relative; }
+  .breadcrumb a::after, .ticker__list a::after, .site-footer__nav a::after, .site-footer__legal a::after, .site-footer__capabilities a::after { content: ""; position: absolute; inset: -12px -4px; }
+  html body .pillar { min-height: 44px; }
+  html body .acc__btn { min-height: 56px; }
+  html body .ticker__list a { display: inline-flex; align-items: center; min-height: 44px; }
+  html body .breadcrumb li { min-height: 24px; }
+  html body .site-footer__nav { gap: 4px; }
+  html body .site-footer__nav a { display: inline-flex; align-items: center; min-height: 44px; }
+  html body .site-footer__capabilities ul { gap: 0; }
+  html body .site-footer__capabilities a { display: inline-flex; align-items: center; min-height: 44px; }
+  html body .site-footer__legal a { display: inline-flex; align-items: center; min-height: 44px; }
+}
+
+/* Leftovers: every remaining size sits on the 4pt grid */
+html body :is(dt, dd, address.location__body, .location__body, .faq__answer, .faq__intro, .openings__apply, .benefits__lead-phone, .team__panel a) { font-size: 16px !important; line-height: 24px !important; }
+html body :is(.connect__eyebrow, .pillar) { font-size: 14px !important; line-height: 20px !important; }
+html body .site-footer__menu { font-size: 16px !important; line-height: 24px !important; }
+html body :is(.site-footer a, .text-link, .location__cta) { font-size: 16px !important; line-height: 24px !important; }
+html body .site-footer__bottom a, html body .site-footer__legal a { font-size: 14px !important; line-height: 20px !important; }
+html body .site-footer__nav a { font-size: 16px !important; line-height: 24px !important; }
+@media (max-width: 767px) {
+  html body :is(main li, main p, main a, main span):not(.btn *):not(.tag):not(.eyebrow):not(.pillar):not([class*="acc__"]):not([class*="display"]) { font-size: max(var(--min-body, 14px), 1em); }
+}
+html body :is(.site-footer__menu, .faq__intro, .faq__answer, address.location__body, .legal__toc, .legal__toc a) { font-size: 16px !important; line-height: 24px !important; }
+html body .legal__toc { height: auto; }
+@media (max-width: 767px) { html body .breadcrumb a { display: inline-flex; align-items: center; min-height: 24px; } }
+
+/* Breadcrumbs: links and the current page share one size */
+html body .breadcrumb, html body .breadcrumb :is(a, span, li) { font-size: 14px !important; line-height: 20px !important; }
+
+/* Industry cards: the text block is anchored to the bottom, so a long description grows upward and always keeps 24px below it, on hover or not */
+@media (min-width: 768px) {
+  html body .industry:not(.industry--link) div { top: auto !important; bottom: 24px; inset-inline: 24px; transition: none; }
+  html body .industry:not(.industry--link) p { margin-top: 8px; }
+  html body .industry--reveal:not(.industry--link) p { max-height: 0; margin-top: 0; overflow: hidden; opacity: 0; transition: max-height var(--motion), margin var(--motion), opacity var(--motion); }
+  html body .industry--reveal:not(.industry--link):is(:hover, :focus-visible, :focus-within) p { max-height: 260px; margin-top: 8px; opacity: 1; }
+}

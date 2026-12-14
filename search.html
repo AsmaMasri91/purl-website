@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script data-lang-boot>try{if(localStorage.getItem("purl-lang")==="ar"){var d=document.documentElement;d.lang="ar";d.dir="rtl";d.classList.add("i18n-pending");setTimeout(function(){d.classList.remove("i18n-pending")},3000)}}catch(e){}</script>
+  <title>Search | PURL</title>
+  <meta name="description" content="Search PURL ingredients, applications, industries and company pages.">
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@500&family=Almarai:wght@300;400;700;800&family=Inter:wght@300;400;500;600&family=Onest:wght@300;400;500;600&family=Roboto&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="pages.css">
+  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="features.css">
+  <link rel="stylesheet" href="mobile.css">
+  <link rel="stylesheet" href="type.css">
+</head>
+<body class="inner-page search-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="site-header__logo" href="index.html">
+      <img src="assets/logo-dark.svg" width="134" height="35" alt="PURL home">
+    </a>
+    <button class="menu-toggle" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu"><span></span><span></span><span></span></button>
+    <!-- Phone and tablet: search sits beside the menu button -->
+    <a class="header-search" href="search.html" aria-label="Search" aria-current="page"><img src="assets/icon-search.svg" width="21" height="21" alt=""></a>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="about.html">About us</a></li>
+        <li class="has-menu"><a href="food-ingredients.html">Food Ingredients</a>
+          <button class="site-nav__toggle" type="button" aria-expanded="false" aria-controls="dropdown-food" aria-label="Food Ingredients pages"></button>
+          <div class="dropdown" id="dropdown-food">
+            <p class="dropdown__label">Our Best Products</p>
+            <ul>
+              <li><a href="starches.html"><span>Starches &amp; Modified Starches</span></a></li>
+              <li><a href="glucose-syrups.html"><span>Glucose Syrups</span></a></li>
+              <li><a href="maltodextrins.html"><span>Maltodextrins &amp; Dried Syrups</span></a></li>
+              <li><a href="bread-crumbs.html"><span>Bread Crumbs</span></a></li>
+              <li><a href="bakery-beverage-confectionery.html"><span>Bakery, Beverage &amp; Confectionery</span></a></li>
+              <li><a href="dairy-baby-foods.html"><span>Dairy &amp; Baby Foods</span></a></li>
+              <li><a href="sauces-soups-dressings.html"><span>Sauces, Soups &amp; Dressings</span></a></li>
+              <li><a href="meat-fish-poultry.html"><span>Meat, Fish &amp; Poultry</span></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="has-menu"><a href="bio-solutions.html">Bio Solutions</a>
+          <button class="site-nav__toggle" type="button" aria-expanded="false" aria-controls="dropdown-bio" aria-label="Bio Solutions pages"></button>
+          <div class="dropdown" id="dropdown-bio">
+            <p class="dropdown__label">Core Applications</p>
+            <ul>
+              <li><a href="paper-board.html"><span>Paper &amp; Board</span></a></li>
+              <li><a href="corrugated-board.html"><span>Corrugated Board</span></a></li>
+              <li><a href="surface-wet-end.html"><span>Surface &amp; Wet-End Applications</span></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="has-menu"><a href="industries.html">Industries</a>
+          <button class="site-nav__toggle" type="button" aria-expanded="false" aria-controls="dropdown-industries" aria-label="Industries pages"></button>
+          <div class="dropdown" id="dropdown-industries">
+            <p class="dropdown__label">Food &amp; Beverage Industries</p>
+            <ul>
+              <li><a href="bakery-confectionery.html"><span>Bakery &amp; Confectionery</span></a></li>
+              <li><a href="dairy-ice-cream.html"><span>Dairy &amp; Ice Cream</span></a></li>
+              <li><a href="beverages-instant-drinks.html"><span>Beverages &amp; Instant Drinks</span></a></li>
+              <li><a href="savory-foods-sauces-soups.html"><span>Savory Foods, Sauces &amp; Soups</span></a></li>
+            </ul>
+          </div>
+        </li>
+        <li><a href="sustainability.html">Sustainability</a></li>
+        <li><a href="news.html">News &amp; Media</a></li>
+      </ul>
+    </nav>
+    <div class="site-header__actions">
+      <a class="round-btn" href="search.html" aria-label="Search" aria-current="page"><img src="assets/icon-search.svg" width="21" height="21" alt=""></a>
+      <button class="round-btn round-btn--lang" type="button" data-lang-toggle data-i18n="off" aria-label="Language: English. Switch to Arabic">EN</button>
+      <a class="btn btn--header" href="contact.html">Contact Us Now <img src="assets/chevron-light.svg" width="8" height="18" alt=""></a>
+    </div>
+    <dialog class="mobile-menu" id="mobile-menu" aria-label="Menu">
+      <div class="mobile-menu__bar">
+        <a href="index.html"><img src="assets/logo-dark.svg" width="100" height="26" alt="PURL home"></a>
+        <button class="mobile-menu__close" type="button" aria-label="Close menu" autofocus><span class="burger" aria-hidden="true"><span></span><span></span><span></span></span></button>
+      </div>
+      <div class="mobile-menu__body">
+        <nav aria-label="Mobile">
+          <p class="mobile-menu__label">Menu</p>
+          <ul class="mobile-menu__links">
+            <li><a href="about.html">About us</a></li>
+            <li class="has-sub">
+              <div class="mobile-menu__row"><a href="food-ingredients.html">Food Ingredients</a>
+                <button class="mobile-menu__toggle" type="button" aria-expanded="false" aria-controls="submenu-food" aria-label="Food Ingredients pages"></button>
+              </div>
+              <div class="mobile-sub" id="submenu-food">
+                <ul>
+                  <li><a href="starches.html">Starches &amp; Modified Starches</a></li>
+                  <li><a href="glucose-syrups.html">Glucose Syrups</a></li>
+                  <li><a href="maltodextrins.html">Maltodextrins &amp; Dried Syrups</a></li>
+                  <li><a href="bread-crumbs.html">Bread Crumbs</a></li>
+                  <li><a href="bakery-beverage-confectionery.html">Bakery, Beverage &amp; Confectionery</a></li>
+                  <li><a href="dairy-baby-foods.html">Dairy &amp; Baby Foods</a></li>
+                  <li><a href="sauces-soups-dressings.html">Sauces, Soups &amp; Dressings</a></li>
+                  <li><a href="meat-fish-poultry.html">Meat, Fish &amp; Poultry</a></li>
+                </ul>
+              </div>
+            </li>
+            <li class="has-sub">
+              <div class="mobile-menu__row"><a href="bio-solutions.html">Bio Solutions</a>
+                <button class="mobile-menu__toggle" type="button" aria-expanded="false" aria-controls="submenu-bio" aria-label="Bio Solutions pages"></button>
+              </div>
+              <div class="mobile-sub" id="submenu-bio">
+                <ul>
+                  <li><a href="paper-board.html">Paper &amp; Board</a></li>
+                  <li><a href="corrugated-board.html">Corrugated Board</a></li>
+                  <li><a href="surface-wet-end.html">Surface &amp; Wet-End Applications</a></li>
+                </ul>
+              </div>
+            </li>
+            <li class="has-sub">
+              <div class="mobile-menu__row"><a href="industries.html">Industries</a>
+                <button class="mobile-menu__toggle" type="button" aria-expanded="false" aria-controls="submenu-industries" aria-label="Industries pages"></button>
+              </div>
+              <div class="mobile-sub" id="submenu-industries">
+                <ul>
+                  <li><a href="bakery-confectionery.html">Bakery &amp; Confectionery</a></li>
+                  <li><a href="dairy-ice-cream.html">Dairy &amp; Ice Cream</a></li>
+                  <li><a href="beverages-instant-drinks.html">Beverages &amp; Instant Drinks</a></li>
+                  <li><a href="savory-foods-sauces-soups.html">Savory Foods, Sauces &amp; Soups</a></li>
+                </ul>
+              </div>
+            </li>
+            <li><a href="sustainability.html">Sustainability</a></li>
+            <li><a href="news.html">News &amp; Media</a></li>
+          </ul>
+        </nav>
+        <div class="mobile-menu__contact">
+          <a class="btn" href="contact.html">Contact Us Now <img src="assets/chevron-light.svg" width="8" height="18" alt=""></a>
+        </div>
+        <div class="mobile-menu__lang">
+          <p id="menu-language"><img src="assets/menu-globe.svg" width="20" height="20" alt=""> Language</p>
+          <div class="lang-toggle" role="group" aria-labelledby="menu-language"><button type="button" data-lang="ar" data-i18n="off" aria-pressed="false" aria-label="العربية">AR</button><button type="button" data-lang="en" data-i18n="off" aria-pressed="true" aria-label="English">EN</button></div>
+        </div>
+      </div>
+    </dialog>
+  </header>
+
+  <main id="main">
+    <section class="search-hero" aria-labelledby="page-title">
+      <div class="wrap">
+        <p class="search-hero__eyebrow">Search</p>
+        <h1 id="page-title">What are you looking for?</h1>
+        <form class="search" role="search" action="search.html" method="get">
+          <label class="visually-hidden" for="search-input">Search the PURL website</label>
+          <div class="search__field">
+            <input id="search-input" name="q" type="search" placeholder="Try “starches” or “bakery”" autocomplete="off" maxlength="80" enterkeyhint="search">
+            <button class="search__clear" type="button" aria-label="Clear search" hidden></button>
+          </div>
+          <button class="btn btn--white search__go" type="submit">Search <img src="assets/chevron-dark.svg" width="8" height="18" alt=""></button>
+        </form>
+      </div>
+    </section>
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="index.html">Home</a></li>
+        <li><span aria-current="page">Search</span></li>
+      </ol>
+    </nav>
+    <section class="results wrap" aria-label="Search results">
+      <noscript><p class="results__empty">Search needs JavaScript. Please use the menu to browse the site.</p></noscript>
+      <div class="results__filters" role="group" aria-label="Filter results" hidden></div>
+      <p class="results__status" data-i18n="off" role="status"></p>
+      <p class="results__suggest" data-i18n="off" hidden></p>
+      <ol class="results__list" data-i18n="off"></ol>
+      <button class="btn btn--outline results__more" type="button" hidden>Show More Results <img src="assets/chevron-dark.svg" width="8" height="18" alt=""></button>
+      <div class="results__help">
+        <h2>Popular searches</h2>
+        <ul class="results__popular" data-i18n="off"></ul>
+        <h2>Browse the site</h2>
+        <ul class="results__browse">
+          <li><a href="food-ingredients.html"><span>Food Ingredients</span></a></li>
+          <li><a href="bio-solutions.html"><span>Bio Solutions</span></a></li>
+          <li><a href="industries.html"><span>Industries</span></a></li>
+          <li><a href="sustainability.html"><span>Sustainability</span></a></li>
+          <li><a href="contact.html"><span>Contact Us</span></a></li>
+        </ul>
+      </div>
+    </section>
+    <section class="newsletter" id="newsletter" aria-labelledby="newsletter-title">
+      <!-- Edit in tools/sync_shared.py. Test build: addresses are checked, but nothing is sent or stored. -->
+      <div class="newsletter__inner">
+        <h2 id="newsletter-title">Subscribe to our newsletter</h2>
+        <p class="newsletter__lead">Product updates, ingredient developments and application insight from the PURL team.</p>
+        <form class="newsletter__form" novalidate>
+          <label class="visually-hidden" for="newsletter-email">Email address</label>
+          <div class="newsletter__row">
+            <input id="newsletter-email" type="email" placeholder="name@company.com" autocomplete="email" autocapitalize="none" spellcheck="false" required aria-describedby="newsletter-error newsletter-note">
+            <button class="btn newsletter__send" type="button"><span class="newsletter__label">Subscribe</span> <img src="assets/chevron-light.svg" width="8" height="18" alt=""></button>
+          </div>
+          <div class="newsletter__message" aria-live="polite">
+            <p class="newsletter__error" id="newsletter-error"></p>
+            <button class="newsletter__fix" type="button" hidden></button>
+          </div>
+          <p class="newsletter__note" id="newsletter-note">By subscribing you agree to receive email updates from PURL.<br> See our <a href="privacy.html">Privacy Policy</a>.</p>
+        </form>
+        <div class="newsletter__done" tabindex="-1" hidden>
+          <img src="assets/success-icon.svg" width="56" height="56" alt="">
+          <h3>Thank you for subscribing!</h3>
+          <p>Updates will go to <strong class="newsletter__address"></strong>.</p>
+          <button class="btn btn--outline newsletter__again" type="button">Subscribe Another Email <img src="assets/chevron-dark.svg" width="8" height="18" alt=""></button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__cols">
+      <img class="site-footer__logo" src="assets/logo-light.svg" width="287" height="75" alt="PURL">
+      <div class="site-footer__menu">
+        <h2>Menu</h2>
+        <ul class="site-footer__nav">
+        <li><a href="about.html">About us</a></li>
+        <li><a href="food-ingredients.html">Food Ingredients</a></li>
+        <li><a href="bio-solutions.html">Bio Solutions</a></li>
+        <li><a href="industries.html">Industries</a></li>
+        <li><a href="sustainability.html">Sustainability</a></li>
+        <li><a href="news.html">News &amp; Media</a></li>
+        <li><a href="careers.html">Careers</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="site-footer__contact">
+        <h2 class="site-footer__title">Our Locations</h2>
+        <div>
+          <h2>Manufacturing Facility</h2>
+          <p>KEZAD A&nbsp;- Plot No. <span class="nowrap">KHIA8-176</span>&nbsp;- Al Ma`Mourah&nbsp;- KHIA 8&nbsp;- Abu Dhabi&nbsp;- United Arab Emirates</p>
+        </div>
+        <div>
+          <h2 class="font-heading">Corporate Office Address:</h2>
+          <p>Al Ghurair Foods, Al Ghurair Centre, Deira, Dubai, United Arab Emirates</p>
+        </div>
+        <div>
+          <h2>Contact</h2>
+          <p class="site-footer__light">T: +XX XXXXXXXX<br>E: info@purl.com</p>
+        </div>
+      </div>
+      <div class="site-footer__capabilities">
+        <h2>Our Capabilities</h2>
+        <ul>
+          <li><a href="starches.html"><span>Starches &amp; Modified Starches</span></a></li>
+          <li><a href="glucose-syrups.html"><span>Glucose Syrups &amp; Sweetening Systems</span></a></li>
+          <li><a href="maltodextrins.html"><span>Maltodextrins &amp; Dried Syrups</span></a></li>
+          <li><a href="industries.html"><span>Food &amp; Industrial Applications</span></a></li>
+          <li><a href="contact.html#enquiry"><span>Formulation &amp; Application Support</span></a></li>
+        </ul>
+      </div>
+      <div class="site-footer__about">
+        <p class="site-footer__legal"><a href="terms.html">Terms &amp; Conditions</a><a class="font-heading" href="privacy.html">Privacy Policy</a></p>
+        <h2>Sustainable from Source to Solution</h2>
+        <p>At PURL, we focus on responsible sourcing, consistent quality, and reliable manufacturing—supporting long-term partnerships across food, beverage, and industrial markets.</p>
+      </div>
+    </div>
+    <div class="site-footer__bottom">
+      <!-- Social profile addresses are still to be supplied. -->
+      <ul aria-label="Social media">
+        <li><a href="#" aria-label="Facebook"><img src="assets/footer-facebook.svg" width="35" height="36" alt=""></a></li>
+        <li><a href="#" aria-label="Instagram"><img src="assets/footer-instagram.svg" width="36" height="36" alt=""></a></li>
+        <li><a href="#" aria-label="LinkedIn"><img src="assets/footer-linkedin.svg" width="36" height="36" alt=""></a></li>
+      </ul>
+      <p>© 2025 PURL. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="locales/ar.js" defer></script>
+  <script src="i18n.js" defer></script>
+  <script src="script.js" defer></script>
+  <script src="search-index.js" defer></script>
+  <script src="search.js" defer></script>
+  <script src="chat.js" defer></script>
+</body>
+</html>

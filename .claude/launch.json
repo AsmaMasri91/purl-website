@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "purl", "runtimeExecutable": "sh", "runtimeArgs": ["-c", "cd /private/tmp/claude-502/s/040470037089/scratchpad/site && exec python3 -m http.server 5183"], "port": 5183 }
+  ]
+}
