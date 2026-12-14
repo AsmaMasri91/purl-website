@@ -292,7 +292,7 @@ main section[id] { scroll-margin-top: max(0px, calc(var(--header-clear) - var(--
 /* ---------- Footer ---------- */
 .site-footer { padding: 80px var(--pad) 40px; background: var(--brand); color: var(--white); }
 .site-footer h2, .site-footer p { margin: 0; }
-.site-footer__cols { display: grid; grid-template-columns: 287px 130px 261px 165px 288px; justify-content: space-between; column-gap: 24px; max-width: 1296px; margin-inline: auto; }
+.site-footer__cols { display: grid; grid-template-columns: 287px 130px 261px 165px 165px; justify-content: space-between; column-gap: 24px; max-width: 1296px; margin-inline: auto; }
 .site-footer__menu h2, .site-footer__title { font: 600 14px/20px var(--font-body); }
 .site-footer__menu .site-footer__nav { margin-top: 22px; }
 .site-footer__contact h2.site-footer__title { margin: 0 0 2px; font: 600 14px/20px var(--font-body); text-transform: none; }
@@ -307,7 +307,8 @@ main section[id] { scroll-margin-top: max(0px, calc(var(--header-clear) - var(--
 .site-footer__capabilities li { max-width: 165px; }
 .site-footer__legal { display: flex; gap: 40px; font-size: 16px; font-weight: 300; line-height: 21px; white-space: nowrap; }
 .site-footer__legal a { text-decoration: underline; }
-.site-footer__about h2 { margin-top: 69px; font-size: 16px; font-weight: 600; line-height: 19.6px; }
+.site-footer__logo { display: block; }
+.site-footer__about h2 { margin-top: 40px; font-size: 16px; font-weight: 600; line-height: 19.6px; }
 .site-footer__about h2 + p { max-width: 282px; margin-top: 20px; font: 300 13px/19.6px var(--font-heading); }
 .site-footer__bottom { display: flex; justify-content: space-between; align-items: center; max-width: 1296px; margin: 64px auto 0; padding-top: 32px; border-top: 1px solid rgb(255 255 255 / .6); }
 .site-footer__bottom ul { display: flex; gap: var(--btn-gap); }
