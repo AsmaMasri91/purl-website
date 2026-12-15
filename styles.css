@@ -157,11 +157,10 @@ main section[id] { scroll-margin-top: max(0px, calc(var(--header-clear) - var(--
 .hero__cta-secondary { position: absolute; inset-inline-end: 72px; top: calc(704px - var(--lift)); }
 .hero__pillars { position: absolute; inset-inline-start: 72px; top: calc(800px - var(--lift)); display: flex; align-items: center; gap: var(--space-16); }
 .pillar { padding: 0; border: 0; background: none; cursor: pointer; font: 400 18px/36px var(--font-heading); letter-spacing: -.36px; white-space: nowrap; transition: color var(--motion); }
-.pillar:nth-of-type(1) { min-width: 131px; text-align: start; }
-.pillar:nth-of-type(2) { min-width: 175px; text-align: start; }
-.pillar:nth-of-type(3) { min-width: 169px; text-align: start; }
 .pillar:hover { color: var(--accent); }
-.pillar[aria-pressed="true"] { color: var(--accent); font-weight: 500; }
+/* The active label is thickened with a hairline stroke instead of a heavier weight, so its width never changes
+   and the row doesn't shift as the slides rotate; the labels sit one gap from each chevron, as on tablet. */
+.pillar[aria-pressed="true"] { color: var(--accent); -webkit-text-stroke: .4px currentColor; }
 .hero__progress { position: absolute; inset-inline-start: 72px; inset-inline-end: 72px; top: calc(853px - var(--lift)); height: 3px; overflow: hidden; }
 .hero__track { position: absolute; inset-inline-start: 0; top: 0; width: 100%; height: 3px; }
 .hero__active { position: absolute; inset-inline-start: 0; top: 0; width: 33.333%; height: 3px; transition: width .6s ease; }
@@ -487,7 +486,6 @@ main section[id] { scroll-margin-top: max(0px, calc(var(--header-clear) - var(--
   .hero__slide .hero__lead { translate: none; width: 100%; padding-inline-end: max(0px, 100% - 600px); font-size: clamp(18px, 2.4vw, 24px); line-height: 1.5; }
   .hero__social { order: 1; margin-inline-start: auto; }
   .hero__pillars { flex-wrap: wrap; row-gap: 0; }
-  .pillar { min-width: 0 !important; }
   .hero__progress { inset-inline-start: var(--pad); inset-inline-end: var(--pad); top: auto; bottom: var(--hero-bottom); }
 
   .intro__text { font-size: clamp(24px, 3.4vw, 36px); line-height: 1.47; }

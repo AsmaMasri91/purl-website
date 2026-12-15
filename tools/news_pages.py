@@ -34,7 +34,7 @@ def card(i):
               <p class="news-card__meta"><time datetime="{iso}">{shown}</time></p>
               <h3>{E(t)}</h3>
               <p class="news-card__text">{E(summ)}</p>
-              <a class="text-link" href="news-{s}.html"><span class="link-text">Read More</span> {CHEV}<span class="visually-hidden">: {E(t)}</span></a>
+              <a class="text-link" href="news-{s}.html"><span class="link-text">Explore More</span> {CHEV}<span class="visually-hidden">: {E(t)}</span></a>
             </div>
           </li>'''
 
@@ -50,7 +50,7 @@ def hero(eyebrow, h1, intro, img, buttons):
 {intro_html}{actions}      </div>
     </section>'''
 
-CONTACT = f'          <a class="btn btn--white page-hero__primary" href="contact.html">Contact Our Team <img src="assets/chevron-dark.svg" width="8" height="18" alt=""></a>'
+CONTACT = f'          <a class="btn btn--white page-hero__primary" href="contact.html">Contact Us Now <img src="assets/chevron-dark.svg" width="8" height="18" alt=""></a>'
 
 # ---- listing
 chips = '\n'.join(f'            <button class="chip" type="button" data-filter="{k}" aria-pressed="false">{v}</button>' for k, v in TYPES.items())

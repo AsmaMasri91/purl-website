@@ -128,7 +128,7 @@
   ];
   // Questions about a whole range
   const RANGES = [
-    [/\bbio\b|bio ?solution|core application|industrial (use|application)|الحلول الحيويه|حلول حيويه|التطبيقات الاساسيه/, () => ({ text: N_('Bio Solutions covers these core applications:'), links: [...pageLinks(8), link(N_('All Bio Solutions'), 'bio-solutions.html')] })],
+    [/\bbio\b|bio ?solution|core application|industrial (use|application)|الحلول الحيويه|حلول حيويه|التطبيقات الاساسيه/, () => ({ text: N_('Bio Solutions covers these core applications:'), links: [...pageLinks(8), link(N_('Explore Bio Solutions'), 'bio-solutions.html')] })],
     [/industr|sector|market|who do you serve|food (and|&) beverage|application|قطاع|اسواق|تطبيق/, () => ({ text: N_('PURL ingredients serve these food and beverage industries:'), links: [...pageLinks(4, 8), link(N_('All industries'), 'industries.html')] })],
     [/ingredient|product|portfolio|range|what do you (do|sell|make|offer)|مكون|منتج|محفظه|ماذا (تبيعون|تقدمون|تصنعون)/, () => ({ text: N_('These are our ingredient groups:'), links: [...pageLinks(0, 4), link(N_('All food ingredients'), 'food-ingredients.html')] })],
     [/about|company|al ?ghurair|\bpurl\b|من نحن|الشركه|الغرير|عنكم/, () => ({ text: { about: 'about.html' }, links: [link(N_('About PURL'), 'about.html')] })],
