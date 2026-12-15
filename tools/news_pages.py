@@ -39,16 +39,15 @@ def card(i):
           </li>'''
 
 def hero(eyebrow, h1, intro, img, buttons):
-    return f'''    <section class="page-hero page-hero--dark" aria-labelledby="page-title">
+    intro_html = f'        <p class="page-hero__intro">{E(intro)}</p>\n' if intro else ''
+    actions = f'        <div class="page-hero__actions">\n{buttons}\n        </div>\n' if buttons else ''
+    mod = '' if (intro or buttons) else ' page-hero--title'
+    return f'''    <section class="page-hero page-hero--dark{mod}" aria-labelledby="page-title">
       <img class="page-hero__media" src="assets/{img}" alt="" fetchpriority="high">
       <div class="page-hero__inner">
         <p class="page-hero__eyebrow">{E(eyebrow)}</p>
         <h1 id="page-title">{E(h1)}</h1>
-        <p class="page-hero__intro">{E(intro)}</p>
-        <div class="page-hero__actions">
-{buttons}
-        </div>
-      </div>
+{intro_html}{actions}      </div>
     </section>'''
 
 CONTACT = f'          <a class="btn btn--white page-hero__primary" href="contact.html">Contact Our Team <img src="assets/chevron-dark.svg" width="8" height="18" alt=""></a>'
@@ -95,7 +94,7 @@ for n, i in enumerate(ITEMS):
     h = re.sub(r'<title>.*?</title>', f'<title>{E(t)} | PURL</title>', head)
     h = re.sub(r'<meta name="description" content=".*?">', f'<meta name="description" content="{E(summ)}">', h)
     others = [x for x in ITEMS if x is not i][:3]
-    body = f'''{hero(TYPES[ty], t, shown, img, CONTACT)}
+    body = f'''{hero(TYPES[ty], t, '', img, '')}
 
     <article class="article wrap" aria-labelledby="article-title">
       <p class="eyebrow"><time datetime="{iso}">{shown}</time></p>
@@ -104,7 +103,6 @@ for n, i in enumerate(ITEMS):
         <p>{E(summ)}</p>
         <p>[Full announcement to be supplied.]</p>
         <p>To discuss this with the PURL team, or to ask for samples and technical information, get in touch and we will be glad to help.</p>
-        <a class="btn" href="contact.html">Contact Our Team <img src="assets/chevron-light.svg" width="8" height="18" alt=""></a>
       </div>
     </article>
     <section class="news wrap news--more" aria-labelledby="more-news-title">

@@ -287,6 +287,11 @@
   [dir="rtl"] .page-hero:not(.page-hero--about) .page-hero__inner > * { position: static; width: auto; max-width: none; }
   [dir="rtl"] .page-hero:not(.page-hero--about) .page-hero__inner > :is(.page-hero__eyebrow, .page-hero__actions) { grid-column: 1 / -1; }
 }
+/* Title-only heroes (news articles): no intro or buttons, so the title sits on the hero's bottom edge like every other hero */
+@media (min-width: 1200px) {
+  .page-hero--title .page-hero__inner { display: flex; flex-direction: column; justify-content: flex-end; gap: var(--space-24); padding: 0 var(--space-72) var(--hero-bottom); }
+  .page-hero--title .page-hero__inner > * { position: static; width: auto; max-width: 747px; }
+}
 @media (min-width: 768px) {
   [dir="rtl"] .snack { display: grid; grid-template-columns: minmax(0, 52%) minmax(0, 1fr); column-gap: var(--space-24); align-items: start; }
   [dir="rtl"] .snack p { position: static; }
