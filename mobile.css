@@ -386,6 +386,7 @@
   .field--consent { padding: 0; border: 0; }
   .consent { line-height: 18px; }
   .enquiry__send { min-height: 48px; margin: 0; }
+  .captcha, .captcha + .enquiry__send { margin-top: 0; }
   .form-card:has(.sent:not([hidden])) { padding-block: var(--space-32); }
   .sent { padding-block: var(--space-40); }
   .sent h2 { font-size: 20px; line-height: 28px; }

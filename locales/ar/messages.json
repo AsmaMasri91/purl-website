@@ -115,5 +115,6 @@
     "many": "{n} نتيجة قريبة",
     "other": "{n} نتيجة قريبة"
   },
-  "PURL Website": "موقع PURL"
+  "PURL Website": "موقع PURL",
+  "Please confirm that you’re human.": "يرجى تأكيد أنك لست روبوتاً."
 }

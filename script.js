@@ -357,6 +357,10 @@ each('.acc', (accordion) => {
   });
 });
 
+// CAPTCHA placement: a tick box that marks where the live provider's widget goes. It is required, but it does no
+// real bot check until a provider (and its site key and server check) is connected.
+const CAPTCHA_PROBLEM = N_('Please confirm that you’re human.');
+
 // Contact form. Test build: it checks the fields and shows the confirmation. Nothing is sent or stored.
 each('.enquiry', (form) => {
   const card = form.closest('.form-card');
@@ -367,6 +371,7 @@ each('.enquiry', (form) => {
   let toastTimer;
 
   function problem(field) {
+    if (field.name === 'captcha') return field.checked ? '' : CAPTCHA_PROBLEM;
     if (field.type === 'checkbox') return field.checked ? '' : N_('Please tick the box to continue.');
     const value = field.value.trim();
     if (field.required && !value) return N_('This field is required.');
@@ -376,7 +381,7 @@ each('.enquiry', (form) => {
 
   function check(field) {
     const message = problem(field);
-    i18n.set(field.closest('.field').querySelector('.field__error'), message);
+    i18n.set(field.closest('.field, .captcha').querySelector('.field__error'), message);
     field.setAttribute('aria-invalid', String(Boolean(message)));
     return !message;
   }
@@ -413,7 +418,7 @@ each('.enquiry', (form) => {
     form.reset();
     fields.forEach((field) => {
       field.removeAttribute('aria-invalid');
-      i18n.set(field.closest('.field').querySelector('.field__error'), '');
+      i18n.set(field.closest('.field, .captcha').querySelector('.field__error'), '');
     });
     sent.hidden = true;
     form.hidden = false;
